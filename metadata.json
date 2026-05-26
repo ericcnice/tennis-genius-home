@@ -1,0 +1,6 @@
+{
+  "name": "Tennis Genius",
+  "description": "App de palpites clássico e placares em tempo real para fãs de tênis dos maiores Grand Slams: Wimbledon, Roland Garros, US Open e Australian Open.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
